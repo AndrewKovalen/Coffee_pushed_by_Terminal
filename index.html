@@ -16,14 +16,18 @@
       <nav class="navbar">
         <a href="" class="logo">Coffee<span>.</span></a>
         <ul class="menu-links">
-          <span id="close-menu-btn" class="material-symbols-outlined">close</span>
-          <li><a href="#">Home</a></li>
+            <button id="close-menu-btn" class="material-symbols-outlined">
+              close
+            </button>
+          <li><a class="active" href="#">Home</a></li>
           <li><a href="#">Products</a></li>
           <li><a href="#">Testimonials</a></li>
           <li><a href="#">About Us</a></li>
           <li><a href="#">Contact Us</a></li>
         </ul>
-        <span id="menu-btn" class="material-symbols-outlined">menu</span>
+        <button id="menu-btn" class="material-symbols-outlined">
+          menu
+        </button>
       </nav>
     </header>
 
@@ -38,20 +42,7 @@
         <button>Order Now</button>
       </div>
     </section>
-    <script>
-      const header = document.querySelector('header')
-      const menuBtn = document.querySelector('#menu-btn')
-      const closeMenuBtn = document.querySelector('#close-menu-btn')
 
-      // Toggle mobile menu on menu button click
-      menuBtn.addEventListener('click', () => {
-        header.classList.toggle('show-mobile-menu')
-      })
-
-      // Close mobile menu on close button click
-      closeMenuBtn.addEventListener('click', () => {
-        menuBtn.click()
-      })
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>
